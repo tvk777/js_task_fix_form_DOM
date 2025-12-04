@@ -1,0 +1,2 @@
+"use strict";function capitalizeFirstLetter(t){return"string"!=typeof t||0===t.length?t:t.charAt(0).toUpperCase()+t.slice(1)}var allInputs=document.querySelectorAll("input");console.log(allInputs),allInputs.forEach(function(t){var e=t.getAttribute("id"),l=capitalizeFirstLetter(t.getAttribute("name")),r=document.createElement("label");r.setAttribute("for",e),r.setAttribute("class","field-label"),r.textContent=l,t.setAttribute("placeholder",l),t.before(r)});
+//# sourceMappingURL=js_task_fix_form_DOM.45edb971.js.map
